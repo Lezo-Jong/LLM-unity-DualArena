@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74f7d0f3845d1cc42903598c71861dd7, type: 3}
+  m_Name: CombatStats_Shared
+  m_EditorClassIdentifier: Assembly-CSharp::AIvsPlayer.Combat.CombatStats
+  maxHp: 100
+  maxStamina: 100
+  staminaRegenPerSec: 18
+  staminaRegenDelay: 0.6
+  moveSpeed: 3.6
+  backpedalMultiplier: 0.6
+  strafeMultiplier: 0.8
+  attackDamage: 16
+  attackRange: 2.2
+  attackArcDegrees: 100
+  attackWindup: 0.8
+  attackActive: 0.12
+  attackRecovery: 0.7
+  attackCooldown: 0.15
+  attackStaminaCost: 20
+  dodgeDistance: 3.2
+  dodgeDuration: 0.32
+  iFrameStart: 0.05
+  iFrameEnd: 0.6
+  dodgeCooldown: 0.55
+  dodgeStaminaCost: 25
+  blockDamageReduction: 0.85
+  blockArcDegrees: 140
+  blockStaminaCostPerHit: 30
+  blockMoveSpeedMultiplier: 0.45
+  guardBreakStun: 1.1
+  hitstunDuration: 0.4
+  knockbackSpeed: 4
+  knockbackDuration: 0.12

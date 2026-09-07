@@ -1,0 +1,54 @@
+# ===== Unity가 다시 만드는 것 (절대 커밋 금지) =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ===== IDE / 자동 생성 =====
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+
+# ===== 빌드 산출물 =====
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ===== 비밀 =====
+# LLMSettings.asset 에 apiKey 가 담길 수 있다. 확인 후 필요하면 아래 주석 해제.
+# **/LLMSettings.asset
+*.key
+.env
+
+# ===== 분석 =====
+__pycache__/
+*.pyc
+
+# ===== 기타 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+check.txt
+
+# .meta 는 반드시 커밋한다. 빼면 씬/프리팹의 스크립트 연결이 끊어진다.
