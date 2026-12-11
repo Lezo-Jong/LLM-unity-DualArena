@@ -20,6 +20,8 @@
 
 ## 1. 왜 다시 만들었는가 — 전작이 답하지 못한 질문
 
+> **2026-12 추가:** 아래 표는 이 프로젝트를 시작할 때(2026-09)의 전작 코드를 설명합니다. 전작은 이후 추론 결과가 NPC 행동에 연결되도록 다시 만들었고, 93.47%는 평가 방식의 문제로 철회했습니다. 최신 내용은 [전작 README](https://github.com/Lezo-Jong/Unity-AI-NPC-System)를 보세요.
+
 앞선 프로젝트 [Unity-AI-NPC-System](https://github.com/Lezo-Jong/Unity-AI-NPC-System)은
 `플레이어 로그 → 데이터셋 → PyTorch 학습 → ONNX → Barracuda 추론` 파이프라인을 만들고
 테스트 정확도 93.47%를 얻었다. 그 코드를 다시 읽으면서 발견한 것은 다음 세 가지다.
